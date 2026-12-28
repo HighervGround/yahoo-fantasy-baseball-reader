@@ -23,7 +23,7 @@
   "license": "ISC",
   "dependencies": {
     "axios": "1.23.0",
-    "fast-xml-parser": "5.12.1",
+    "fast-xml-parser": "5.12.2",
     "marked": "^18.4.4",
     "qs": "6.17.2"
   }
